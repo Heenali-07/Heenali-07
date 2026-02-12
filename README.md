@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Heenali 👋
 
-<!--
-**Heenali-07/Heenali-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Engineer with 8+ years of experience in enterprise applications.
 
-Here are some ideas to get you started:
+## 💼 Expertise
+- Manual & Functional Testing
+- API Testing (Postman)
+- SQL & Database Validation
+- Selenium Automation (Java + TestNG)
+- Agile Methodology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+- Building Selenium POM Framework
+- Improving Automation Architecture
+- Strengthening CI/CD knowledge
+
+## 🛠 Tech Stack
+Java | Selenium | TestNG | Maven | SQL | Git | Postman
+
+## 🎯 Career Focus
+Automation Engineering | Framework Design | Quality Engineering
+
+---
+
+Passionate about continuous learning and building reliable automation solutions.
